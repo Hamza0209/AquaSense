@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  thingsboard:
+    image: thingsboard/tb-postgres
+    restart: unless-stopped
+    ports:
+      - "8080:9090"   # Web UI  →  http://localhost:8080
+      - "1883:1883"   # MQTT broker  (sensor_simulator.py connects here)
+      - "5683:5683/udp"  # CoAP (optional, harmless to include)
+    environment:
+      - TB_QUEUE_TYPE=in-memory
+    volumes:
+      - tb-data:/data
+      - tb-logs:/var/log/thingsboard
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9090/api/noauth/activate"]
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 120s   # TB needs ~2 min on first boot
+
+volumes:
+  tb-data:
+  tb-logs:

@@ -1,0 +1,79 @@
+{
+  "trained_at": "2026-04-18T11:05:47.366020",
+  "mode": "synthetic",
+  "n_samples": 50000,
+  "species": [
+    "Cobia",
+    "Striped_Catfish",
+    "Prawns"
+  ],
+  "feature_stats": {
+    "temperature": {
+      "min": 22.0939,
+      "max": 33.6939,
+      "mean": 27.9923,
+      "median": 28.0878,
+      "std": 1.2851
+    },
+    "salinity": {
+      "min": 20.5667,
+      "max": 36.1547,
+      "mean": 31.6745,
+      "median": 32.3857,
+      "std": 2.3958
+    },
+    "dissolved_oxygen": {
+      "min": 2.2356,
+      "max": 8.4249,
+      "mean": 6.3165,
+      "median": 6.4787,
+      "std": 0.8749
+    },
+    "ph": {
+      "min": 7.6075,
+      "max": 8.2304,
+      "mean": 7.9995,
+      "median": 8.0144,
+      "std": 0.0931
+    },
+    "current_speed": {
+      "min": 0.0,
+      "max": 0.6168,
+      "mean": 0.1745,
+      "median": 0.1656,
+      "std": 0.0802
+    }
+  },
+  "summary": {
+    "Cobia": {
+      "mean_score": 0.8178,
+      "max_score": 0.9988,
+      "n_suitable_0.3": 49461,
+      "n_suitable_0.5": 46838,
+      "n_suitable_0.7": 40525,
+      "model_path": "models\\anfis_Cobia.pkl",
+      "trained_at": "2026-04-18T11:05:47.102149",
+      "n_training_samples": 50000
+    },
+    "Striped_Catfish": {
+      "mean_score": 0.8592,
+      "max_score": 0.9994,
+      "n_suitable_0.3": 49993,
+      "n_suitable_0.5": 49758,
+      "n_suitable_0.7": 46985,
+      "model_path": "models\\anfis_Striped_Catfish.pkl",
+      "trained_at": "2026-04-18T11:05:47.169110",
+      "n_training_samples": 50000
+    },
+    "Prawns": {
+      "mean_score": 0.7967,
+      "max_score": 0.9991,
+      "n_suitable_0.3": 48797,
+      "n_suitable_0.5": 44791,
+      "n_suitable_0.7": 37933,
+      "model_path": "models\\anfis_Prawns.pkl",
+      "trained_at": "2026-04-18T11:05:47.266186",
+      "n_training_samples": 50000
+    }
+  }
+}

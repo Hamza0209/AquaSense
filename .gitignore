@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+*.egg-info/
+
+# Models (large files)
+anfis/models/*.pkl
+
+# Device tokens (sensitive)
+iot/device_tokens.json
+
+# Logs
+*.log
+scoring_engine.log
+
+# Docker volumes
+tb-data/
+tb-logs/
+
+# OS
+.DS_Store
+Thumbs.db
