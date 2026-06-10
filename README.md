@@ -54,4 +54,3 @@ Open **http://localhost:5000** → login: `admin / aqua2024`
 - Real-time ANFIS suitability scoring for Cobia, Striped Catfish and Prawns
 - Interactive Leaflet.js map with Top-N site filtering
 - Species-specific remediation guidance for unsuitable locations
-- Role-based login (Admin / Operator / Viewer)
